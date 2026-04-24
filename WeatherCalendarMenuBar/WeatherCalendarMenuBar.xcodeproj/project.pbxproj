@@ -8,30 +8,32 @@
 
 /* Begin PBXBuildFile section */
 		AA000001 /* WeatherCalendarMenuBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000 /* WeatherCalendarMenuBarApp.swift */; };
-		AA000004 /* WeatherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000003 /* WeatherModel.swift */; };
-		AA000006 /* HolidayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000005 /* HolidayModel.swift */; };
-		AA000008 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000007 /* CalendarViewModel.swift */; };
-		AA00000A /* MainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000009 /* MainContentView.swift */; };
-		AA00000C /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000B /* WeatherView.swift */; };
-		AA00000E /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000D /* CalendarView.swift */; };
-		AA000010 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000F /* OverviewView.swift */; };
+		AA000003 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000002 /* main.swift */; };
+		AA000006 /* WeatherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000005 /* WeatherModel.swift */; };
+		AA000008 /* HolidayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000007 /* HolidayModel.swift */; };
+		AA00000A /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000009 /* CalendarViewModel.swift */; };
+		AA00000C /* MainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000B /* MainContentView.swift */; };
+		AA00000E /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000D /* WeatherView.swift */; };
+		AA000010 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000F /* CalendarView.swift */; };
+		AA000012 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011 /* OverviewView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		AA000000 /* WeatherCalendarMenuBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCalendarMenuBarApp.swift; sourceTree = "<group>"; };
-		AA000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		AA000003 /* WeatherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherModel.swift; sourceTree = "<group>"; };
-		AA000005 /* HolidayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HolidayModel.swift; sourceTree = "<group>"; };
-		AA000007 /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
-		AA000009 /* MainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
-		AA00000B /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
-		AA00000D /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
-		AA00000F /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
-		AA000012 /* WeatherCalendarMenuBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherCalendarMenuBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000002 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		AA000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000005 /* WeatherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherModel.swift; sourceTree = "<group>"; };
+		AA000007 /* HolidayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HolidayModel.swift; sourceTree = "<group>"; };
+		AA000009 /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		AA00000B /* MainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
+		AA00000D /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		AA00000F /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		AA000011 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		AA000014 /* WeatherCalendarMenuBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherCalendarMenuBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		AA000015 /* Frameworks */ = {
+		AA000017 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -41,50 +43,51 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		AA000011 /* Products */ = {
+		AA000013 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA000012 /* WeatherCalendarMenuBar.app */,
+				AA000014 /* WeatherCalendarMenuBar.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		AA000013 /* WeatherCalendarMenuBar */ = {
+		AA000015 /* WeatherCalendarMenuBar */ = {
 			isa = PBXGroup;
 			children = (
+				AA000002 /* main.swift */,
 				AA000000 /* WeatherCalendarMenuBarApp.swift */,
-				AA000002 /* Info.plist */,
-				AA000016 /* Models */,
-				AA000017 /* ViewModels */,
-				AA000018 /* Views */,
+				AA000004 /* Info.plist */,
+				AA000018 /* Models */,
+				AA000019 /* ViewModels */,
+				AA00001A /* Views */,
 			);
 			path = WeatherCalendarMenuBar;
 			sourceTree = "<group>";
 		};
-		AA000016 /* Models */ = {
+		AA000018 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				AA000003 /* WeatherModel.swift */,
-				AA000005 /* HolidayModel.swift */,
+				AA000005 /* WeatherModel.swift */,
+				AA000007 /* HolidayModel.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		AA000017 /* ViewModels */ = {
+		AA000019 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
-				AA000007 /* CalendarViewModel.swift */,
+				AA000009 /* CalendarViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
 		};
-		AA000018 /* Views */ = {
+		AA00001A /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				AA000009 /* MainContentView.swift */,
-				AA00000B /* WeatherView.swift */,
-				AA00000D /* CalendarView.swift */,
-				AA00000F /* OverviewView.swift */,
+				AA00000B /* MainContentView.swift */,
+				AA00000D /* WeatherView.swift */,
+				AA00000F /* CalendarView.swift */,
+				AA000011 /* OverviewView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -92,21 +95,21 @@
 		AA0000FF /* WeatherCalendarMenuBar */ = {
 			isa = PBXGroup;
 			children = (
-				AA000013 /* WeatherCalendarMenuBar */,
-				AA000011 /* Products */,
+				AA000015 /* WeatherCalendarMenuBar */,
+				AA000013 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AA000014 /* WeatherCalendarMenuBar */ = {
+		AA000016 /* WeatherCalendarMenuBar */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA00001B /* Build configuration list for PBXNativeTarget "WeatherCalendarMenuBar" */;
+			buildConfigurationList = AA00001D /* Build configuration list for PBXNativeTarget "WeatherCalendarMenuBar" */;
 			buildPhases = (
-				AA000019 /* Sources */,
-				AA000015 /* Frameworks */,
-				AA00001A /* Resources */,
+				AA00001B /* Sources */,
+				AA000017 /* Frameworks */,
+				AA00001C /* Resources */,
 			);
 			buildRules = (
 			);
@@ -114,7 +117,7 @@
 			);
 			name = WeatherCalendarMenuBar;
 			productName = WeatherCalendarMenuBar;
-			productReference = AA000012 /* WeatherCalendarMenuBar.app */;
+			productReference = AA000014 /* WeatherCalendarMenuBar.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -127,7 +130,7 @@
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					AA000014 = {
+					AA000016 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
@@ -142,17 +145,17 @@
 				Base,
 			);
 			mainGroup = AA0000FF /* WeatherCalendarMenuBar */;
-			productRefGroup = AA000011 /* Products */;
+			productRefGroup = AA000013 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AA000014 /* WeatherCalendarMenuBar */,
+				AA000016 /* WeatherCalendarMenuBar */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		AA00001A /* Resources */ = {
+		AA00001C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -162,25 +165,26 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		AA000019 /* Sources */ = {
+		AA00001B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA000003 /* main.swift in Sources */,
 				AA000001 /* WeatherCalendarMenuBarApp.swift in Sources */,
-				AA000004 /* WeatherModel.swift in Sources */,
-				AA000006 /* HolidayModel.swift in Sources */,
-				AA000008 /* CalendarViewModel.swift in Sources */,
-				AA00000A /* MainContentView.swift in Sources */,
-				AA00000C /* WeatherView.swift in Sources */,
-				AA00000E /* CalendarView.swift in Sources */,
-				AA000010 /* OverviewView.swift in Sources */,
+				AA000006 /* WeatherModel.swift in Sources */,
+				AA000008 /* HolidayModel.swift in Sources */,
+				AA00000A /* CalendarViewModel.swift in Sources */,
+				AA00000C /* MainContentView.swift in Sources */,
+				AA00000E /* WeatherView.swift in Sources */,
+				AA000010 /* CalendarView.swift in Sources */,
+				AA000012 /* OverviewView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		AA00001C /* Debug */ = {
+		AA00001E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -243,7 +247,7 @@
 			};
 			name = Debug;
 		};
-		AA00001D /* Release */ = {
+		AA00001F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -299,7 +303,7 @@
 			};
 			name = Release;
 		};
-		AA00001E /* Debug */ = {
+		AA000020 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
@@ -323,7 +327,7 @@
 			};
 			name = Debug;
 		};
-		AA00001F /* Release */ = {
+		AA000021 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
@@ -350,11 +354,11 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AA00001B /* Build configuration list for PBXNativeTarget "WeatherCalendarMenuBar" */ = {
+		AA00001D /* Build configuration list for PBXNativeTarget "WeatherCalendarMenuBar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00001E /* Debug */,
-				AA00001F /* Release */,
+				AA000020 /* Debug */,
+				AA000021 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -362,8 +366,8 @@
 		AA0000FD /* Build configuration list for PBXProject "WeatherCalendarMenuBar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00001C /* Debug */,
-				AA00001D /* Release */,
+				AA00001E /* Debug */,
+				AA00001F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
